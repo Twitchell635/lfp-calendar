@@ -8,9 +8,9 @@ X-WR-TIMEZONE:America/Los_Angeles
 X-WR-CALDESC:Active and upcoming tasks from the LFP Jira GND board
 BEGIN:VEVENT
 UID:GND-372@lfp-jira-gnd
-DTSTAMP:20261213T140040Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
+DTSTAMP:20261214T140042Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
 SUMMARY:📋 [GND-372] Reformulate Garden Rich for WSDA compliance — remove Lane Blend\, bump Nutri-Rich
 DESCRIPTION:Key: GND-372\\nStatus: To Do\\nPriority: High\\nEpic: Register All Soil Mixes Under Washington State Agricultural Department Organic Certification Program\\nhttps://tmitchelllfp.atlassian.net/browse/GND-372
 URL:https://tmitchelllfp.atlassian.net/browse/GND-372
@@ -18,7 +18,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:GND-278@lfp-jira-gnd
-DTSTAMP:20261213T140040Z
+DTSTAMP:20261214T140042Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:📋 [GND-278] Run shaker test on garden compost 
@@ -28,9 +28,9 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:GND-318@lfp-jira-gnd
-DTSTAMP:20261213T140040Z
-DTSTART;VALUE=DATE:20261126
-DTEND;VALUE=DATE:20261127
+DTSTAMP:20261214T140042Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
 SUMMARY:📋 [GND-318] QC Setup — Start Herbicide Bioassay on Barnyard Compost Current Lot
 DESCRIPTION:Key: GND-318\\nStatus: To Do\\nPriority: Medium\\nEpic: Implement Compost Bioassay Program — Persistent Herbicide Detection\\nhttps://tmitchelllfp.atlassian.net/browse/GND-318
 URL:https://tmitchelllfp.atlassian.net/browse/GND-318
