@@ -8,7 +8,7 @@ X-WR-TIMEZONE:America/Los_Angeles
 X-WR-CALDESC:Active and upcoming tasks from the LFP Jira GND board
 BEGIN:VEVENT
 UID:GND-372@lfp-jira-gnd
-DTSTAMP:20270101T140025Z
+DTSTAMP:20270102T140026Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:✅ [GND-372] Reformulate Garden Rich for WSDA compliance — remove Lane Blend\, bump Nutri-Rich
